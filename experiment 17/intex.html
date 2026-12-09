@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        input {
+            display: block;
+            margin-bottom: 10px;
+            padding: 8px;
+            width: 250px;
+        }
+
+        button {
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <form>
+        <input type="text" placeholder="Full name" required>
+
+        <input type="email" placeholder="you@college.edu" required>
+
+        <input type="tel" placeholder="10-digit mobile"
+               pattern="[0-9]{10}" required>
+
+        <input type="password" placeholder="Min 6 characters"
+               minlength="6" required>
+
+        <input type="number" placeholder="Age (1)" min="1" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+</html>
